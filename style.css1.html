@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background:
+        radial-gradient(circle at 10% 15%, #287fc5 0%, transparent 30%),
+        radial-gradient(circle at 90% 85%, #164d91 0%, transparent 35%),
+        #06152e;
+}
+
+.container {
+    width: 100%;
+    max-width: 560px;
+    padding: 40px;
+    background: linear-gradient(145deg, #ffffff, #dcecff);
+    border-radius: 25px;
+    border: 1px solid #8dcaff;
+    box-shadow: 0 20px 50px #00000066;
+    position: relative;
+    overflow: hidden;
+}
+
+.container::before {
+    content: "JB";
+    position: absolute;
+    right: 15px;
+    top: 5px;
+    font-size: 100px;
+    font-weight: bold;
+    color: #b9dcfa;
+    opacity: 0.35;
+}
+
+h1 {
+    position: relative;
+    text-align: center;
+    color: #082b55;
+    font-size: 29px;
+    letter-spacing: 1px;
+    padding-bottom: 12px;
+}
+
+.line {
+    width: 75px;
+    height: 5px;
+    margin: 15px auto 28px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #07549b, #49b7ff);
+}
+
+h2 {
+    text-align: center;
+    font-size: 25px;
+    color: #0875c1;
+    margin-bottom: 25px;
+}
+
+p {
+    position: relative;
+    background: #f4f9ff;
+    padding: 17px;
+    margin: 13px 0;
+    border-radius: 12px;
+    border: 1px solid #c5e2ff;
+    border-left: 5px solid #1689d5;
+    color: #173655;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+p:hover {
+    background: #d7edff;
+    transform: translateX(5px);
+}
+
+strong {
+    color: #07549b;
+}
+
+@media (max-width: 500px) {
+    .container {
+        padding: 27px 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
+Compose
